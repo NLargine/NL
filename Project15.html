@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+
+    <title>Abyssal | Nicholas Morris</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="styles.css">
+
+    <meta name="description" content="Abyssal, an underwater action RPG by Nicholas Morris. Play the game, watch the trailer and explore the creatures of Blacktide.">
+<style>
+.hero-background{background:url(media/abyssal/hero.webp) center 40%/cover}
+.hero{min-height:clamp(570px,49vw,810px);padding-top:110px;justify-content:flex-end}
+.hero::before{background:linear-gradient(90deg,#030d16cc,transparent 65%),linear-gradient(0deg,var(--ink),transparent 45%)}
+.hero h1{font-size:clamp(4rem,10vw,10rem);margin:10px 0 16px}
+.hero p{max-width:485px;font-size:clamp(1rem,1.5vw,1.3rem);color:white;line-height:1.5}
+.eyebrow,.selector button,figcaption{font:600 .79rem/1.5 var(--font-body);letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.hero-button::after{content:"↗"}.hero-button{margin:0}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:24px}
+.main-content{padding-top:0}
+.split{display:grid;grid-template-columns:1.6fr 1fr;align-items:center;gap:36px}
+video,figure,img{width:100%;display:block;margin:0}
+video{background:#06121a;border-radius:8px}
+figcaption{margin-top:13px;color:var(--muted);letter-spacing:.06em}
+section+section{border-top:1px solid var(--line)}
+.selector{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 25px}
+.selector button,dialog button{background:var(--panel);border:1px solid var(--line-strong);padding:11px 14px;cursor:pointer;color:white;border-radius:4px}
+.selector button[aria-pressed=true],.selector button:hover{background:var(--accent);color:var(--ink)}
+[hidden]{display:none!important}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.shots a:first-child{grid-column:1/-1}
+.shots img{border-radius:6px;cursor:zoom-in}
+.shots a:hover{outline:2px solid var(--accent)}
+dialog{margin:auto;width:min(96vw,1600px);padding:0;border:0;background:var(--ink);color:white}
+dialog::backdrop{background:#02080cef}
+dialog img{max-height:80vh;object-fit:contain}
+dialog div{display:flex;align-items:center;gap:10px;padding:10px}
+dialog span{flex:1}
+@media(max-width:800px){
+.split,.shots{grid-template-columns:1fr;gap:20px}
+.hero{min-height:650px;padding:110px 20px 48px}
+.hero-background{background-position:65% center}
+.hero::before{background:linear-gradient(0deg,var(--ink) 5%,#03101dd9 38%,transparent 72%,#030d1680)}
+.hero h1{font-size:clamp(3rem,14vw,6rem)}
+.selector button{padding:10px 7px;font-size:.7rem;letter-spacing:.04em}
+dialog span{font-size:.8rem}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="hero-background"></div>
+<a class="back-link" href="index.html#work">← Back to portfolio</a>
+<div class="hero-content">
+<div class="eyebrow">OpenGame Jam 2026 · Solo · Unity 6</div>
+<h1>Abyssal</h1>
+<p>Alice needs to know if the last train can cross the bridge. You can see the wreck on the ocean floor.</p>
+<nav><a class="hero-button" href="https://opengame.io/g/gcgp96j3k5" target="_blank" rel="noopener">Play in browser</a><a href="#trailer">Watch trailer ↓</a></nav>
+</div></header>
+<main class="main-content">
+<section id="trailer" class="split">
+<figure><video controls playsinline preload="none" poster="media/abyssal/poster.webp" src="media/abyssal/still-calling.mp4" aria-label="Still Calling launch trailer"><track kind="captions" srclang="en" label="English" src="media/abyssal/still-calling.vtt"></video>
+<figcaption>Still Calling · Launch trailer · <a href="https://www.youtube.com/watch?v=xQlxvUYhz2Y">YouTube ↗</a></figcaption></figure>
+<div><h2>On the line</h2>
+<p>I wanted players to look forward to coming home after a dive. At first you return to Keel Station to repair Finch and spend your scrap. Then you start wondering whether the phone will ring.</p>
+<p>It’s an isometric action RPG. You pilot a salvage sub through a drowned city, fight for parts and piece together what happened to the night clerk at Platform Nine.</p>
+<a href="#hunts">Explore Blacktide ↓</a></div></section>
+<section id="hunts"><h2>Blacktide hunts</h2>
+<p>I built three optional hunts around a single question. What can you learn about a creature just by watching it move?</p>
+<div class="selector" role="group" aria-label="Choose a Blacktide specimen"></div>
+<article class="split hunt" id="hunt0" data-name="Red Harp"><video muted playsinline loop controls preload="none" aria-label="Red Harp rotating specimen, silent" poster="media/abyssal/case0.jpg" src="media/abyssal/case0.mp4"></video><div><div class="eyebrow">01 / Coral Exchange</div><h3>Red Harp</h3><p><strong>A fan of spines.</strong> The spines hang in the water before turning to follow the fish. Catch two in a single sonar pulse and you get an opening for a charged shot. Later, breaking a pin gives you a dash back.</p></div></article><article class="split hunt" id="hunt1" data-name="The Veil"><video muted playsinline loop controls preload="none" aria-label="The Veil rotating specimen, silent" poster="media/abyssal/case1.jpg" src="media/abyssal/case1.mp4"></video><div><div class="eyebrow">02 / Ink Garden</div><h3>The Veil</h3><p><strong>The golden eye.</strong> The Veil fills the water with doubles. Only the real creature keeps its gold eye. You can pick off the decoys from safety or swim in close and use sonar before it lunges.</p></div></article><article class="split hunt" id="hunt2" data-name="Bellsmith"><video muted playsinline loop controls preload="none" aria-label="Bellsmith rotating specimen, silent" poster="media/abyssal/case2.jpg" src="media/abyssal/case2.mp4"></video><div><div class="eyebrow">03 / The Foundry</div><h3>Bellsmith</h3><p><strong>The raised claw.</strong> With both claws intact, Bellsmith takes only a quarter of the damage you deal. The moment it lifts a claw to strike is your best chance to break through.</p></div></article>
+</section>
+<section><h2>Below the city</h2>
+<p>The pilot has good reason to think Alice is a recording. To test the line, you choose how many times to ring a bronze bell. That choice changes what Alice says and the signal you find in the Archive.</p>
+<div class="shots"><a href="media/abyssal/02.webp"><img loading="lazy" src="media/abyssal/02.webp" alt="Alice calls from the ticket window at Platform Nine"></a>
+<a href="media/abyssal/01.webp"><img loading="lazy" src="media/abyssal/01.webp" alt="Sonar spreads across Keel as a whale passes overhead"></a>
+<a href="media/abyssal/03.webp"><img loading="lazy" src="media/abyssal/03.webp" alt="Finch faces Crownback with three drones and a shield"></a>
+<a href="media/abyssal/04.webp"><img loading="lazy" src="media/abyssal/04.webp" alt="The Trident refit at Keel Station"></a>
+<a href="media/abyssal/05.webp"><img loading="lazy" src="media/abyssal/05.webp" alt="A firefight over the tracks of the Sunken Viaduct"></a>
+<a href="media/abyssal/06.webp"><img loading="lazy" src="media/abyssal/06.webp" alt="An ambush in the Glass Gardens"></a>
+<a href="media/abyssal/07.webp"><img loading="lazy" src="media/abyssal/07.webp" alt="The submerged stars of the Orrery"></a>
+</div></section>
+<section><h2>Making Abyssal</h2>
+<div class="split"><div>
+<p>I made Abyssal solo for the OpenGame jam and entered it in the Chroma Awards’ Interactive Narrative category. I directed the design, story, art and audio, working with Codex agents across Unity, Blender and browser testing.</p>
+<p>One of the biggest changes came from playing with a fully upgraded Finch. Bosses were dying before I could see their attacks. I went back through the late encounters, gave enemies more room to pursue the player and added pressure during the Keeper fight.</p>
+<p>I used Nano Banana for Alice’s expressions and story illustrations, ElevenLabs for voice performances and Lyria for the score.</p></div>
+<div><h3>Take Finch out</h3><p>Play free in a desktop browser with a controller or keyboard and mouse. Move with WASD, aim and fire with the mouse, dash with Space and ping with Q.</p>
+<a class="hero-button" href="https://opengame.io/g/gcgp96j3k5">Play Abyssal</a></div></div></section>
+<a href="index.html#work">← All projects</a></main>
+<footer><p>© 2026 Nicholas Morris</p></footer>
+<dialog aria-label="Gameplay gallery"><img alt=""><div><button aria-label="Previous image">←</button><span aria-live="polite"></span><button aria-label="Next image">→</button><button aria-label="Close gallery">✕</button></div></dialog>
+<script>
+const hunts=[...document.querySelectorAll('.hunt')], selector=document.querySelector('.selector');
+const still=matchMedia('(prefers-reduced-motion: reduce)');
+let active=0, visible=false;
+function show(i){
+ active=i;
+ hunts.forEach((h,k)=>{
+   selector.children[k].setAttribute('aria-pressed',k===i);
+   h.hidden=k!==i;
+   const v=h.querySelector('video');
+   if(k===i && visible && !still.matches) v.play().catch(()=>{});
+   else v.pause();
+ });
+}
+hunts.forEach((h,i)=>{
+ const b=document.createElement('button');
+ b.textContent=h.dataset.name;
+ b.setAttribute('aria-controls',h.id);
+ b.onclick=()=>show(i);
+ selector.append(b);
+});
+show(0);
+new IntersectionObserver(([entry])=>{
+ visible=entry.isIntersecting;
+ show(active);
+},{threshold:.2}).observe(document.querySelector('#hunts'));
+const modal=document.querySelector('dialog'), shots=[...document.querySelectorAll('.shots img')];
+let at=0;
+function openShot(i){
+ at=(i+shots.length)%shots.length;
+ const im=modal.querySelector('img');
+ im.src=shots[at].src;
+ im.alt=shots[at].alt;
+ modal.querySelector('span').textContent=(at+1)+' / '+shots.length+' · '+im.alt;
+ if(!modal.open)modal.showModal();
+}
+shots.forEach((im,i)=>im.parentElement.onclick=e=>{e.preventDefault();openShot(i)});
+const [prev,next,closeBtn]=modal.querySelectorAll('button');
+prev.onclick=()=>openShot(at-1);
+next.onclick=()=>openShot(at+1);
+closeBtn.onclick=()=>modal.close();
+modal.onclick=e=>{if(e.target===modal)modal.close()};
+modal.onkeydown=e=>{if(e.key==='ArrowRight')next.click();if(e.key==='ArrowLeft')prev.click()};
+</script></body></html>
